@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0A1828">
+<meta name="description" content="MARHABA — the Holcim El-Djazaïr executive visit companion.">
+<title>MARHABA · Holcim El-Djazaïr</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./icons/favicon.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MARHABA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --p-navy:oklch(.20 .04 252);--p-navy2:oklch(.25 .055 252);--p-cyan:oklch(.76 .15 222);--p-green:oklch(.77 .17 124);--p-paper:oklch(.98 .004 240);--p-muted:oklch(.79 .035 246);
+ --surface:var(--p-navy);--surface-raised:var(--p-navy2);--text:var(--p-paper);--text-muted:var(--p-muted);--accent:var(--p-cyan);--action:var(--p-green);
+}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--surface);color:var(--text);font:16px/1.5 Inter,sans-serif}button,a{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,iframe:focus-visible{outline:3px solid var(--accent);outline-offset:2px}[hidden]{display:none!important}
+#hostbar{height:60px;padding:6px max(12px,env(safe-area-inset-right)) 6px max(12px,env(safe-area-inset-left));display:flex;align-items:center;gap:16px;background:var(--surface);border-bottom:1px solid oklch(.37 .05 247)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1}.brand img{width:38px;height:38px}.brand strong{display:block;font:800 16px Montserrat,sans-serif;letter-spacing:.04em}.brand span{display:block;color:var(--text-muted);font-size:12px;white-space:nowrap}
+.actions{display:flex;align-items:center;gap:8px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid oklch(.44 .05 247);background:var(--surface-raised);color:var(--text);text-decoration:none;font-weight:700;font-size:14px;transition:background .18s,transform .18s}.btn:hover{background:oklch(.31 .06 252)}.btn:active{transform:scale(.98)}.btn.primary{background:var(--action);border-color:var(--action);color:var(--p-navy)}.btn.primary:hover{background:oklch(.82 .16 124)}
+#frameWrap{position:relative;height:calc(100dvh - 60px);background:var(--p-paper)}#appFrame{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--p-paper)}
+#loader,#offline{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:32px;text-align:center;background:var(--surface);color:var(--text)}#loader img,#offline img{width:88px;height:88px}h1,h2{margin:0;font:800 clamp(24px,5vw,36px) Montserrat,sans-serif}#loader p,#offline p{margin:0;max-width:52ch;color:var(--text-muted)}
+.spinner{width:36px;height:36px;border:3px solid oklch(.36 .05 247);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+#offline{z-index:3}#offline .actions{flex-wrap:wrap;justify-content:center}
+dialog{width:min(520px,92vw);border:0;border-radius:16px;padding:0;background:var(--p-paper);color:var(--p-navy);box-shadow:0 24px 80px oklch(.1 .03 252/.45)}dialog::backdrop{background:oklch(.12 .035 252/.72)}.dialog-head{display:flex;align-items:center;gap:12px;padding:20px;background:var(--surface);color:var(--text)}.dialog-head h2{font-size:22px;flex:1}.icon-btn{width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:var(--text);font-size:28px;line-height:1}.dialog-body{padding:20px 24px 24px}.dialog-body ol{margin:0;padding-left:22px;display:grid;gap:10px}.dialog-body p{margin:0 0 14px;color:oklch(.38 .035 252)}
+#toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));z-index:5;transform:translateX(-50%);padding:10px 18px;border-radius:8px;background:var(--surface-raised);color:var(--text);box-shadow:0 8px 24px oklch(.1 .03 252/.3)}
+body.standalone #hostbar{display:none}body.standalone #frameWrap{height:100dvh}
+@media(max-width:560px){#hostbar{height:56px;gap:8px}.brand{flex:1}.brand img{width:32px;height:32px}.brand>div{display:none}.actions{gap:6px}.btn{padding:8px 10px;font-size:12px;white-space:nowrap}#frameWrap{height:calc(100dvh - 56px)}}
+@media(max-width:340px){.btn{padding:8px;font-size:11px}.actions{gap:4px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header id="hostbar">
+ <div class="brand"><img src="./icons/icon-192.png" alt=""><div><strong>MARHABA</strong><span>Holcim El-Djazaïr</span></div></div>
+ <div class="actions">
+  <a class="btn" id="browserBtn" href="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec" target="_blank" rel="noopener">Open in browser</a>
+  <button class="btn primary" id="installBtn" type="button">Install app</button>
+ </div>
+</header>
+<main id="frameWrap">
+ <div id="loader" role="status"><img src="./icons/icon-192.png" alt="MARHABA"><h1>MARHABA</h1><p id="loadingText">Opening your Holcim El-Djazaïr companion…</p><div class="spinner" aria-hidden="true"></div></div>
+ <iframe id="appFrame" title="MARHABA · Holcim El-Djazaïr" src="about:blank" data-src="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec" allow="clipboard-read; clipboard-write; camera" allowfullscreen></iframe>
+ <section id="offline" hidden aria-labelledby="offlineTitle"><img src="./icons/icon-192.png" alt=""><h2 id="offlineTitle">You are offline</h2><p>MARHABA needs an internet connection to show the live programme, contacts and Google Sheets data. Your stored app data has not been changed.</p><div class="actions"><button class="btn primary" id="retryBtn" type="button">Try again</button><a class="btn" href="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec" target="_blank" rel="noopener">Open in browser</a></div></section>
+</main>
+<dialog id="installHelp" aria-labelledby="installTitle">
+ <div class="dialog-head"><h2 id="installTitle">Install MARHABA</h2><button class="icon-btn" id="closeHelp" type="button" aria-label="Close">×</button></div>
+ <div class="dialog-body"><p id="deviceText">Install the app for quick access from your home screen or desktop.</p><ol id="installSteps"></ol></div>
+</dialog>
+<div id="toast" role="status" hidden>MARHABA was installed.</div>
+<noscript>JavaScript is required. <a href="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec">Open MARHABA directly</a>.</noscript>
+<script src="./app.js" defer></script>
+</body>
+</html>
