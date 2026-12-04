@@ -1,4 +1,4 @@
-const CACHE = 'marhaba-shell-v3';
+const CACHE = 'marhaba-shell-v4';
 const SHELL = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const SHELL = [
   './manifest.webmanifest',
   './icons/favicon.png',
   './icons/apple-touch-icon.png',
+  './apple-touch-icon-v3.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/maskable-192.png',

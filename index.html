@@ -8,7 +8,8 @@
 <title>MARHABA · Holcim El-Djazaïr</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" href="./icons/favicon.png">
-<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-v3.png?v=3">
+<link rel="apple-touch-icon-precomposed" sizes="180x180" href="./apple-touch-icon-v3.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="MARHABA">
@@ -46,7 +47,7 @@ body.standalone #hostbar{display:none}body.standalone #frameWrap{height:100dvh}
 </header>
 <main id="frameWrap">
  <div id="loader" role="status"><img src="./icons/icon-192.png" alt="MARHABA"><h1>MARHABA</h1><p id="loadingText">Opening your Holcim El-Djazaïr companion…</p><div class="spinner" aria-hidden="true"></div></div>
- <iframe id="appFrame" title="MARHABA · Holcim El-Djazaïr" src="about:blank" data-src="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec" allow="clipboard-read; clipboard-write; camera" allowfullscreen></iframe>
+ <iframe id="appFrame" title="MARHABA · Holcim El-Djazaïr" src="about:blank" data-src="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec" allow="clipboard-read; clipboard-write; camera; fullscreen; autoplay; encrypted-media; picture-in-picture; screen-wake-lock" allowfullscreen></iframe>
  <section id="offline" hidden aria-labelledby="offlineTitle"><img src="./icons/icon-192.png" alt=""><h2 id="offlineTitle">You are offline</h2><p>MARHABA needs an internet connection to show the live programme, contacts and Google Sheets data. Your stored app data has not been changed.</p><div class="actions"><button class="btn primary" id="retryBtn" type="button">Try again</button><a class="btn" href="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec" target="_blank" rel="noopener">Open in browser</a></div></section>
 </main>
 <dialog id="installHelp" aria-labelledby="installTitle">
@@ -55,6 +56,6 @@ body.standalone #hostbar{display:none}body.standalone #frameWrap{height:100dvh}
 </dialog>
 <div id="toast" role="status" hidden>MARHABA was installed.</div>
 <noscript>JavaScript is required. <a href="https://script.google.com/a/macros/holcim.com/s/AKfycbw4xrbnmc3Nb7ZSmIa4iHkCRR1n8XarEW2NXsOXpyDe20-DOJ3O-AyDvi1-t05XwcGL/exec">Open MARHABA directly</a>.</noscript>
-<script src="./app.js" defer></script>
+<script src="./app.js?v=4" defer></script>
 </body>
 </html>

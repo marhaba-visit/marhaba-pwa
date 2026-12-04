@@ -6,6 +6,7 @@ const installHelp = document.querySelector('#installHelp');
 const installSteps = document.querySelector('#installSteps');
 const deviceText = document.querySelector('#deviceText');
 const loadingText = document.querySelector('#loadingText');
+const IS_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 let deferredInstall = null;
 let loadingTimer = null;
 let loadRequest = 0;
@@ -39,6 +40,12 @@ async function loadApp() {
     return;
   }
   if (request !== loadRequest) return;
+  if (IS_IOS) {
+    // Safari blocks Google sign-in cookies inside an iframe: open the app directly (first-party).
+    loadingText.textContent = 'Opening MARHABA…';
+    location.replace(frame.dataset.src);
+    return;
+  }
   frame.src = frame.dataset.src;
   loadingTimer = setTimeout(() => {
     loadingText.textContent = 'This is taking longer than usual. Check your Holcim sign-in or use “Open in browser”.';
